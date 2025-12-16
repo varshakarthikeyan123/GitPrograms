@@ -1,4 +1,6 @@
-﻿namespace GitPrograms.Program1_FeatureBranch
+﻿// Calculator feature branch
+
+namespace GitPrograms.Program1_FeatureBranch
 {
     class Calculator
     {
