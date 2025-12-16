@@ -4,6 +4,7 @@
     {
         public bool ProcessPayment(dynamic payment)
         {
+            if (payment == null) return false;
             return true;
         }
     }
