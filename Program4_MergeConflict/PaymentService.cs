@@ -4,7 +4,7 @@
     {
         public bool ProcessPayment(dynamic payment)
         {
-            return true;
+            return payment.Amount > 0;
         }
     }
 }
